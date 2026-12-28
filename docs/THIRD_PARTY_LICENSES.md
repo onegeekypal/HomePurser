@@ -84,10 +84,10 @@ Not covered because it does not ship: test dependencies, debug-only dependencies
 | [Guava ListenableFuture](https://github.com/google/guava) | 1.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [JetBrains Java Annotations](https://github.com/JetBrains/java-annotations) | 23.0.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [JSpecify annotations](https://github.com/jspecify/jspecify) | 1.0.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
-| [KMP-NativeCoroutines](https://github.com/rickclephas/KMP-NativeCoroutines) | 1.0.6 | yes | yes | MIT | [kmp-nativecoroutines](../third-party/texts/kmp-nativecoroutines.txt) |
-| [KMP-ObservableViewModel](https://github.com/rickclephas/KMP-ObservableViewModel) | 1.1.0 | yes | yes | MIT | [kmp-observableviewmodel](../third-party/texts/kmp-observableviewmodel.txt) |
+| [KMP-NativeCoroutines](https://github.com/rickclephas/KMP-NativeCoroutines) | 1.0.8 | yes | yes | MIT | [kmp-nativecoroutines](../third-party/texts/kmp-nativecoroutines.txt) |
+| [KMP-ObservableViewModel](https://github.com/rickclephas/KMP-ObservableViewModel) | 1.1.1 | yes | yes | MIT | [kmp-observableviewmodel](../third-party/texts/kmp-observableviewmodel.txt) |
 | [Koin](https://github.com/InsertKoinIO/koin) | 4.2.2 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
-| [Kotlin standard library and Native runtime](https://github.com/JetBrains/kotlin) | 2.4.20 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-kotlin](../third-party/texts/NOTICE-kotlin.txt) |
+| [Kotlin standard library and Native runtime](https://github.com/JetBrains/kotlin) | 2.5.0 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-kotlin](../third-party/texts/NOTICE-kotlin.txt) |
 | [kotlinx-datetime](https://github.com/Kotlin/kotlinx-datetime) | 0.8.0 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [kotlinx-io](https://github.com/Kotlin/kotlinx-io) | 0.9.1 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-kotlinx-io](../third-party/texts/NOTICE-kotlinx-io.txt) |
 | [kotlinx.atomicfu](https://github.com/Kotlin/kotlinx-atomicfu) | 0.32.1 |  | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-kotlinx-atomicfu](../third-party/texts/NOTICE-kotlinx-atomicfu.txt) |
@@ -111,16 +111,16 @@ Not covered because it does not ship: test dependencies, debug-only dependencies
 <!-- embedded:start -->
 | Component | Version | Android | iOS | Licence | Texts |
 | --- | --- | --- | --- | --- | --- |
-| [Apache Harmony](https://github.com/JetBrains/kotlin/tree/v2.4.20/kotlin-native/runtime/src/main/cpp/dtoa) | kotlin 2.4.20 |  | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-apache-harmony](../third-party/texts/NOTICE-apache-harmony.txt) |
-| [Boost](https://www.boost.org/) | kotlin 2.4.20 | yes | yes | BSL-1.0 | [BSL-1.0](../third-party/texts/BSL-1.0.txt) |
-| [Bounded MPMC queue](https://github.com/JetBrains/kotlin/tree/v2.4.20/kotlin-native/runtime/src/main/cpp/BoundedQueue.hpp) | kotlin 2.4.20 |  | yes | BSD-2-Clause-Views | [vyukov-bounded-queue](../third-party/texts/vyukov-bounded-queue.txt) |
+| [Apache Harmony](https://github.com/JetBrains/kotlin/tree/v2.5.0/kotlin-native/runtime/src/main/cpp/dtoa) | kotlin 2.5.0 |  | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-apache-harmony](../third-party/texts/NOTICE-apache-harmony.txt) |
+| [Boost](https://www.boost.org/) | kotlin 2.5.0 | yes | yes | BSL-1.0 | [BSL-1.0](../third-party/texts/BSL-1.0.txt) |
+| [Bounded MPMC queue](https://github.com/JetBrains/kotlin/tree/v2.5.0/kotlin-native/runtime/src/main/cpp/BoundedQueue.hpp) | kotlin 2.5.0 |  | yes | BSD-2-Clause-Views | [vyukov-bounded-queue](../third-party/texts/vyukov-bounded-queue.txt) |
 | [curve25519-donna](https://github.com/agl/curve25519-donna) | tink 1.8.0 | yes |  | BSD-3-Clause | [curve25519-donna](../third-party/texts/curve25519-donna.txt) |
-| [libbacktrace](https://github.com/ianlancetaylor/libbacktrace) | kotlin 2.4.20 |  | yes | BSD-3-Clause | [libbacktrace](../third-party/texts/libbacktrace.txt) |
+| [libbacktrace](https://github.com/ianlancetaylor/libbacktrace) | kotlin 2.5.0 |  | yes | BSD-3-Clause | [libbacktrace](../third-party/texts/libbacktrace.txt) |
 | [Protocol Buffers Java Lite](https://github.com/protocolbuffers/protobuf) | 3.19.6, in tink | yes |  | BSD-3-Clause | [protobuf](../third-party/texts/protobuf.txt) |
 | [Public Suffix List](https://publicsuffix.org/list/) | okhttp 5.3.2 | yes |  | MPL-2.0 | [MPL-2.0](../third-party/texts/MPL-2.0.txt) |
 | [SwiftAsyncDNSResolver](https://github.com/apple/swift-async-dns-resolver) | dns-sd-kt 1.1.0 |  | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-swift-async-dns-resolver](../third-party/texts/NOTICE-swift-async-dns-resolver.txt) |
-| [ThreeTen backport](https://github.com/ThreeTen/threetenbp) | kotlin 2.4.20, kotlinx-datetime 0.8.0 | yes | yes | BSD-3-Clause | [threetenbp](../third-party/texts/threetenbp.txt) |
-| [Unicode character data](https://www.unicode.org/) | kotlin 2.4.20 |  | yes | LicenseRef-Unicode-UCD | [unicode-kotlin-native](../third-party/texts/unicode-kotlin-native.txt) |
+| [ThreeTen backport](https://github.com/ThreeTen/threetenbp) | kotlin 2.5.0, kotlinx-datetime 0.8.0 | yes | yes | BSD-3-Clause | [threetenbp](../third-party/texts/threetenbp.txt) |
+| [Unicode character data](https://www.unicode.org/) | kotlin 2.5.0 |  | yes | LicenseRef-Unicode-UCD | [unicode-kotlin-native](../third-party/texts/unicode-kotlin-native.txt) |
 | [Unicode IDNA mapping table](https://www.unicode.org/reports/tr46/) | 15.1.0, in okhttp | yes |  | Unicode-3.0 | [Unicode-3.0](../third-party/texts/Unicode-3.0.txt) |
 | [UTF8-CPP](https://github.com/nemtrif/utfcpp) | 2.3.4, in kotlin |  | yes | BSL-1.0 | [BSL-1.0](../third-party/texts/BSL-1.0.txt) |
 <!-- embedded:end -->

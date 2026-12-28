@@ -1166,7 +1166,7 @@
 			repositoryURL = "https://github.com/rickclephas/KMP-ObservableViewModel.git";
 			requirement = {
 				kind = exactVersion;
-				version = 1.1.0;
+				version = 1.1.1;
 			};
 		};
 		95D012FF2D1B7A4500BD23DC /* XCRemoteSwiftPackageReference "KMP-NativeCoroutines" */ = {
@@ -1174,7 +1174,7 @@
 			repositoryURL = "https://github.com/rickclephas/KMP-NativeCoroutines.git";
 			requirement = {
 				kind = exactVersion;
-				version = 1.0.6;
+				version = 1.0.8;
 			};
 		};
 		AA0015 /* XCRemoteSwiftPackageReference "Nuke" */ = {

@@ -863,13 +863,13 @@
     {
       "id": "apache-harmony",
       "name": "Apache Harmony",
-      "version": "kotlin 2.4.20",
+      "version": "kotlin 2.5.0",
       "platforms": [
         "ios"
       ],
       "licence": "Apache-2.0",
       "copyright": "Copyright 2006, 2010 The Apache Software Foundation",
-      "url": "https://github.com/JetBrains/kotlin/tree/v2.4.20/kotlin-native/runtime/src/main/cpp/dtoa",
+      "url": "https://github.com/JetBrains/kotlin/tree/v2.5.0/kotlin-native/runtime/src/main/cpp/dtoa",
       "texts": [
         "Apache-2.0.txt",
         "NOTICE-apache-harmony.txt"
@@ -880,7 +880,7 @@
     {
       "id": "boost",
       "name": "Boost",
-      "version": "kotlin 2.4.20",
+      "version": "kotlin 2.5.0",
       "platforms": [
         "android",
         "ios"
@@ -897,13 +897,13 @@
     {
       "id": "vyukov-bounded-queue",
       "name": "Bounded MPMC queue",
-      "version": "kotlin 2.4.20",
+      "version": "kotlin 2.5.0",
       "platforms": [
         "ios"
       ],
       "licence": "BSD-2-Clause-Views",
       "copyright": "Copyright (c) 2010-2011, Dmitry Vyukov",
-      "url": "https://github.com/JetBrains/kotlin/tree/v2.4.20/kotlin-native/runtime/src/main/cpp/BoundedQueue.hpp",
+      "url": "https://github.com/JetBrains/kotlin/tree/v2.5.0/kotlin-native/runtime/src/main/cpp/BoundedQueue.hpp",
       "texts": [
         "vyukov-bounded-queue.txt"
       ],
@@ -1050,7 +1050,7 @@
     {
       "id": "kmp-nativecoroutines",
       "name": "KMP-NativeCoroutines",
-      "version": "1.0.6",
+      "version": "1.0.8",
       "platforms": [
         "android",
         "ios"
@@ -1063,23 +1063,23 @@
       ],
       "modules": {
         "android": [
-          "com.rickclephas.kmp:kmp-nativecoroutines-annotations-jvm:1.0.6",
-          "com.rickclephas.kmp:kmp-nativecoroutines-core-jvm:1.0.6"
+          "com.rickclephas.kmp:kmp-nativecoroutines-annotations-jvm:1.0.8",
+          "com.rickclephas.kmp:kmp-nativecoroutines-core-jvm:1.0.8"
         ],
         "ios": [
-          "com.rickclephas.kmp:kmp-nativecoroutines-annotations-iosarm64:1.0.6",
-          "com.rickclephas.kmp:kmp-nativecoroutines-core-iosarm64:1.0.6"
+          "com.rickclephas.kmp:kmp-nativecoroutines-annotations-iosarm64:1.0.8",
+          "com.rickclephas.kmp:kmp-nativecoroutines-core-iosarm64:1.0.8"
         ]
       },
       "swiftPackage": {
         "identity": "kmp-nativecoroutines",
-        "revision": "54a45fbb15bc0bebc54081f87683830d3bc9e84e"
+        "revision": "fb166e0b8a600c28d8b4e91361d7c52438867b57"
       }
     },
     {
       "id": "kmp-observableviewmodel",
       "name": "KMP-ObservableViewModel",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "platforms": [
         "android",
         "ios"
@@ -1092,15 +1092,15 @@
       ],
       "modules": {
         "android": [
-          "com.rickclephas.kmp:kmp-observableviewmodel-core-android:1.1.0"
+          "com.rickclephas.kmp:kmp-observableviewmodel-core-android:1.1.1"
         ],
         "ios": [
-          "com.rickclephas.kmp:kmp-observableviewmodel-core-iosarm64:1.1.0"
+          "com.rickclephas.kmp:kmp-observableviewmodel-core-iosarm64:1.1.1"
         ]
       },
       "swiftPackage": {
         "identity": "kmp-observableviewmodel",
-        "revision": "9c73fbf9c879131715fd71e9e243a4ba10fd53a3"
+        "revision": "31ebc7dc70a8e98f54359ee886c0ecc5dd38594a"
       }
     },
     {
@@ -1131,7 +1131,7 @@
     {
       "id": "kotlin",
       "name": "Kotlin standard library and Native runtime",
-      "version": "2.4.20",
+      "version": "2.5.0",
       "platforms": [
         "android",
         "ios"
@@ -1147,10 +1147,10 @@
         "android": [
           "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.10",
           "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.10",
-          "org.jetbrains.kotlin:kotlin-stdlib:2.4.20"
+          "org.jetbrains.kotlin:kotlin-stdlib:2.5.0"
         ],
         "ios": [
-          "org.jetbrains.kotlin:kotlin-stdlib:2.4.20"
+          "org.jetbrains.kotlin:kotlin-stdlib:2.5.0"
         ]
       }
     },
@@ -1383,7 +1383,7 @@
     {
       "id": "libbacktrace",
       "name": "libbacktrace",
-      "version": "kotlin 2.4.20",
+      "version": "kotlin 2.5.0",
       "platforms": [
         "ios"
       ],
@@ -1570,7 +1570,7 @@
     {
       "id": "threetenbp",
       "name": "ThreeTen backport",
-      "version": "kotlin 2.4.20, kotlinx-datetime 0.8.0",
+      "version": "kotlin 2.5.0, kotlinx-datetime 0.8.0",
       "platforms": [
         "android",
         "ios"
@@ -1607,7 +1607,7 @@
     {
       "id": "unicode-kotlin-native",
       "name": "Unicode character data",
-      "version": "kotlin 2.4.20",
+      "version": "kotlin 2.5.0",
       "platforms": [
         "ios"
       ],
