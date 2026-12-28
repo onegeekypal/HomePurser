@@ -1401,7 +1401,7 @@
     {
       "id": "nuke",
       "name": "Nuke and NukeUI",
-      "version": "13.2.3",
+      "version": "14.0.2",
       "platforms": [
         "ios"
       ],
@@ -1413,7 +1413,7 @@
       ],
       "swiftPackage": {
         "identity": "nuke",
-        "revision": "9e37a277bdb527bf3ae71156ded1423f495f5168"
+        "revision": "e548f7a430834410469ca4fb76d2b2bbb761f28d"
       }
     },
     {

@@ -96,7 +96,7 @@ Not covered because it does not ship: test dependencies, debug-only dependencies
 | [KStore](https://github.com/xxfast/KStore) | 1.1.0 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [Ktor client](https://github.com/ktorio/ktor) | 3.6.3 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [KVault](https://github.com/Liftric/kvault) | 1.12.0 | yes | yes | MIT | [kvault](../third-party/texts/kvault.txt) |
-| [Nuke and NukeUI](https://github.com/kean/Nuke) | 13.2.3 |  | yes | MIT | [nuke](../third-party/texts/nuke.txt) |
+| [Nuke and NukeUI](https://github.com/kean/Nuke) | 14.0.2 |  | yes | MIT | [nuke](../third-party/texts/nuke.txt) |
 | [OkHttp](https://github.com/square/okhttp) | 5.5.1 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [Okio](https://github.com/square/okio) | 3.18.2 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [RxSwift](https://github.com/ReactiveX/RxSwift) | 6.10.2 |  | yes | MIT | [rxswift](../third-party/texts/rxswift.txt) |
