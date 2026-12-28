@@ -23,7 +23,7 @@
     {
       "id": "androidx-activity",
       "name": "AndroidX activity",
-      "version": "1.13.0",
+      "version": "1.13.1",
       "platforms": [
         "android"
       ],
@@ -35,9 +35,9 @@
       ],
       "modules": {
         "android": [
-          "androidx.activity:activity-compose:1.13.0",
-          "androidx.activity:activity-ktx:1.13.0",
-          "androidx.activity:activity:1.13.0"
+          "androidx.activity:activity-compose:1.13.1",
+          "androidx.activity:activity-ktx:1.13.1",
+          "androidx.activity:activity:1.13.1"
         ]
       }
     },
@@ -160,7 +160,7 @@
     {
       "id": "androidx-browser",
       "name": "AndroidX browser",
-      "version": "1.9.0",
+      "version": "1.10.0",
       "platforms": [
         "android"
       ],
@@ -172,7 +172,7 @@
       ],
       "modules": {
         "android": [
-          "androidx.browser:browser:1.9.0"
+          "androidx.browser:browser:1.10.0"
         ]
       }
     },
@@ -199,7 +199,7 @@
     {
       "id": "androidx-compose-animation",
       "name": "AndroidX compose.animation",
-      "version": "1.8.1",
+      "version": "1.10.5",
       "platforms": [
         "android"
       ],
@@ -211,15 +211,15 @@
       ],
       "modules": {
         "android": [
-          "androidx.compose.animation:animation-android:1.8.1",
-          "androidx.compose.animation:animation-core-android:1.8.1"
+          "androidx.compose.animation:animation-android:1.10.5",
+          "androidx.compose.animation:animation-core-android:1.10.5"
         ]
       }
     },
     {
       "id": "androidx-compose-foundation",
       "name": "AndroidX compose.foundation",
-      "version": "1.8.1",
+      "version": "1.10.5",
       "platforms": [
         "android"
       ],
@@ -231,8 +231,8 @@
       ],
       "modules": {
         "android": [
-          "androidx.compose.foundation:foundation-android:1.8.1",
-          "androidx.compose.foundation:foundation-layout-android:1.8.1"
+          "androidx.compose.foundation:foundation-android:1.10.5",
+          "androidx.compose.foundation:foundation-layout-android:1.10.5"
         ]
       }
     },
@@ -382,7 +382,7 @@
     {
       "id": "androidx-core-1.19.0",
       "name": "AndroidX core",
-      "version": "1.19.0",
+      "version": "1.20.0",
       "platforms": [
         "android"
       ],
@@ -394,8 +394,8 @@
       ],
       "modules": {
         "android": [
-          "androidx.core:core-ktx:1.19.0",
-          "androidx.core:core:1.19.0"
+          "androidx.core:core-ktx:1.20.0",
+          "androidx.core:core:1.20.0"
         ]
       }
     },
@@ -614,7 +614,7 @@
     {
       "id": "androidx-lifecycle-2.10.0",
       "name": "AndroidX lifecycle",
-      "version": "2.10.0",
+      "version": "2.11.0",
       "platforms": [
         "android"
       ],
@@ -626,20 +626,20 @@
       ],
       "modules": {
         "android": [
-          "androidx.lifecycle:lifecycle-common-java8:2.10.0",
-          "androidx.lifecycle:lifecycle-common-jvm:2.10.0",
-          "androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0",
-          "androidx.lifecycle:lifecycle-livedata-core:2.10.0",
-          "androidx.lifecycle:lifecycle-livedata:2.10.0",
-          "androidx.lifecycle:lifecycle-process:2.10.0",
-          "androidx.lifecycle:lifecycle-runtime-android:2.10.0",
-          "androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0",
-          "androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0",
-          "androidx.lifecycle:lifecycle-viewmodel-android:2.10.0",
-          "androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0",
-          "androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0",
-          "androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0",
-          "androidx.lifecycle:lifecycle-viewmodel:2.10.0"
+          "androidx.lifecycle:lifecycle-common-java8:2.11.0",
+          "androidx.lifecycle:lifecycle-common-jvm:2.11.0",
+          "androidx.lifecycle:lifecycle-livedata-core-ktx:2.11.0",
+          "androidx.lifecycle:lifecycle-livedata-core:2.11.0",
+          "androidx.lifecycle:lifecycle-livedata:2.11.0",
+          "androidx.lifecycle:lifecycle-process:2.11.0",
+          "androidx.lifecycle:lifecycle-runtime-android:2.11.0",
+          "androidx.lifecycle:lifecycle-runtime-compose-android:2.11.0",
+          "androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.0",
+          "androidx.lifecycle:lifecycle-viewmodel-android:2.11.0",
+          "androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.0",
+          "androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0",
+          "androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.0",
+          "androidx.lifecycle:lifecycle-viewmodel:2.11.0"
         ]
       }
     },
@@ -703,7 +703,7 @@
     {
       "id": "androidx-navigation",
       "name": "AndroidX navigation",
-      "version": "2.9.8",
+      "version": "2.10.2",
       "platforms": [
         "android"
       ],
@@ -715,16 +715,16 @@
       ],
       "modules": {
         "android": [
-          "androidx.navigation:navigation-common-android:2.9.8",
-          "androidx.navigation:navigation-compose-android:2.9.8",
-          "androidx.navigation:navigation-runtime-android:2.9.8"
+          "androidx.navigation:navigation-common-android:2.10.2",
+          "androidx.navigation:navigation-compose-android:2.10.2",
+          "androidx.navigation:navigation-runtime-android:2.10.2"
         ]
       }
     },
     {
       "id": "androidx-navigationevent",
       "name": "AndroidX navigationevent",
-      "version": "1.0.0",
+      "version": "1.1.2",
       "platforms": [
         "android"
       ],
@@ -736,8 +736,8 @@
       ],
       "modules": {
         "android": [
-          "androidx.navigationevent:navigationevent-android:1.0.0",
-          "androidx.navigationevent:navigationevent-compose-android:1.0.0"
+          "androidx.navigationevent:navigationevent-android:1.1.2",
+          "androidx.navigationevent:navigationevent-compose-android:1.1.2"
         ]
       }
     },
@@ -801,7 +801,7 @@
     {
       "id": "androidx-savedstate",
       "name": "AndroidX savedstate",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "platforms": [
         "android"
       ],
@@ -813,9 +813,9 @@
       ],
       "modules": {
         "android": [
-          "androidx.savedstate:savedstate-android:1.4.0",
-          "androidx.savedstate:savedstate-compose-android:1.4.0",
-          "androidx.savedstate:savedstate-ktx:1.4.0"
+          "androidx.savedstate:savedstate-android:1.5.0",
+          "androidx.savedstate:savedstate-compose-android:1.5.0",
+          "androidx.savedstate:savedstate-ktx:1.5.0"
         ]
       }
     },
