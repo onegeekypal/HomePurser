@@ -4,7 +4,7 @@
 
 Please report security problems privately. Don't open an issue, pull request or discussion about them.
 
-1. Open the [private vulnerability report form](https://github.com/onegeekypal/unofficial-ha-client/security/advisories/new). You need a GitHub account.
+1. Open the [private vulnerability report form](https://github.com/onegeekypal/HomePurser/security/advisories/new). You need a GitHub account.
 2. Describe the problem, its impact and the steps to reproduce it. Include the platform, the OS version and the commit you built.
 3. Remove access tokens, passwords, server addresses and personal data from logs and screenshots. If a real token was exposed, revoke it in Home Assistant first.
 
