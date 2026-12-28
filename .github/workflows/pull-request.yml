@@ -59,7 +59,7 @@ jobs:
         run: ./gradlew :HomePurserAndroid:ktlintCheck --no-daemon
 
       - name: Android Lint
-        run: ./gradlew :HomePurserAndroid:lintDebug --no-daemon -PskipDependencyUpdateLint=true
+        run: ./gradlew :HomePurserAndroid:lintDebug --no-daemon
 
       - name: Upload lint reports
         if: always()

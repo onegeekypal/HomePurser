@@ -86,10 +86,6 @@ project.extensions.configure<ApplicationExtension>("android") {
     lint {
         abortOnError = true
         warningsAsErrors = false
-        // CI opts out of dependency update hints, which are useful during local development.
-        if (providers.gradleProperty("skipDependencyUpdateLint").orNull.toBoolean()) {
-            disable += setOf("AndroidGradlePluginVersion", "GradleDependency", "NewerVersionAvailable")
-        }
     }
 }
 
