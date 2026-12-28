@@ -950,7 +950,7 @@
     {
       "id": "dns-sd-kt",
       "name": "dns-sd-kt",
-      "version": "1.1.0",
+      "version": "1.1.2",
       "platforms": [
         "android",
         "ios"
@@ -963,10 +963,10 @@
       ],
       "modules": {
         "android": [
-          "com.appstractive:dns-sd-kt-android:1.1.0"
+          "com.appstractive:dns-sd-kt-android:1.1.2"
         ],
         "ios": [
-          "com.appstractive:dns-sd-kt-iosarm64:1.1.0"
+          "com.appstractive:dns-sd-kt-iosarm64:1.1.2"
         ]
       },
       "remark": "Upstream publishes no copyright line."
@@ -1157,7 +1157,7 @@
     {
       "id": "kotlinx-datetime",
       "name": "kotlinx-datetime",
-      "version": "0.8.0",
+      "version": "0.9.1",
       "platforms": [
         "android",
         "ios"
@@ -1170,17 +1170,17 @@
       ],
       "modules": {
         "android": [
-          "org.jetbrains.kotlinx:kotlinx-datetime-jvm:0.8.0"
+          "org.jetbrains.kotlinx:kotlinx-datetime-jvm:0.9.1"
         ],
         "ios": [
-          "org.jetbrains.kotlinx:kotlinx-datetime-iosarm64:0.8.0"
+          "org.jetbrains.kotlinx:kotlinx-datetime-iosarm64:0.9.1"
         ]
       }
     },
     {
       "id": "kotlinx-io",
       "name": "kotlinx-io",
-      "version": "0.9.1",
+      "version": "0.9.3",
       "platforms": [
         "android",
         "ios"
@@ -1194,19 +1194,19 @@
       ],
       "modules": {
         "android": [
-          "org.jetbrains.kotlinx:kotlinx-io-bytestring-jvm:0.9.1",
-          "org.jetbrains.kotlinx:kotlinx-io-core-jvm:0.9.1"
+          "org.jetbrains.kotlinx:kotlinx-io-bytestring-jvm:0.9.3",
+          "org.jetbrains.kotlinx:kotlinx-io-core-jvm:0.9.3"
         ],
         "ios": [
-          "org.jetbrains.kotlinx:kotlinx-io-bytestring-iosarm64:0.9.1",
-          "org.jetbrains.kotlinx:kotlinx-io-core-iosarm64:0.9.1"
+          "org.jetbrains.kotlinx:kotlinx-io-bytestring-iosarm64:0.9.3",
+          "org.jetbrains.kotlinx:kotlinx-io-core-iosarm64:0.9.3"
         ]
       }
     },
     {
       "id": "kotlinx-atomicfu",
       "name": "kotlinx.atomicfu",
-      "version": "0.32.1",
+      "version": "0.33.0",
       "platforms": [
         "ios"
       ],
@@ -1219,7 +1219,7 @@
       ],
       "modules": {
         "ios": [
-          "org.jetbrains.kotlinx:atomicfu-iosarm64:0.32.1"
+          "org.jetbrains.kotlinx:atomicfu-iosarm64:0.33.0"
         ]
       }
     },
@@ -1306,7 +1306,7 @@
     {
       "id": "ktor",
       "name": "Ktor client",
-      "version": "3.5.1",
+      "version": "3.6.3",
       "platforms": [
         "android",
         "ios"
@@ -1319,41 +1319,43 @@
       ],
       "modules": {
         "android": [
-          "io.ktor:ktor-client-content-negotiation-jvm:3.5.1",
-          "io.ktor:ktor-client-core-jvm:3.5.1",
-          "io.ktor:ktor-client-okhttp-jvm:3.5.1",
-          "io.ktor:ktor-client-websockets-jvm:3.5.1",
-          "io.ktor:ktor-events-jvm:3.5.1",
-          "io.ktor:ktor-http-cio-jvm:3.5.1",
-          "io.ktor:ktor-http-jvm:3.5.1",
-          "io.ktor:ktor-io-jvm:3.5.1",
-          "io.ktor:ktor-network-jvm:3.5.1",
-          "io.ktor:ktor-serialization-jvm:3.5.1",
-          "io.ktor:ktor-serialization-kotlinx-json-jvm:3.5.1",
-          "io.ktor:ktor-serialization-kotlinx-jvm:3.5.1",
-          "io.ktor:ktor-sse-jvm:3.5.1",
-          "io.ktor:ktor-utils-jvm:3.5.1",
-          "io.ktor:ktor-websocket-serialization-jvm:3.5.1",
-          "io.ktor:ktor-websockets-jvm:3.5.1"
+          "io.ktor:ktor-client-content-negotiation-jvm:3.6.3",
+          "io.ktor:ktor-client-core-jvm:3.6.3",
+          "io.ktor:ktor-client-okhttp-jvm:3.6.3",
+          "io.ktor:ktor-client-websockets-jvm:3.6.3",
+          "io.ktor:ktor-events-jvm:3.6.3",
+          "io.ktor:ktor-http-cio-jvm:3.6.3",
+          "io.ktor:ktor-http-jvm:3.6.3",
+          "io.ktor:ktor-io-jvm:3.6.3",
+          "io.ktor:ktor-network-jvm:3.6.3",
+          "io.ktor:ktor-openapi-schema-jvm:3.6.3",
+          "io.ktor:ktor-serialization-jvm:3.6.3",
+          "io.ktor:ktor-serialization-kotlinx-json-jvm:3.6.3",
+          "io.ktor:ktor-serialization-kotlinx-jvm:3.6.3",
+          "io.ktor:ktor-sse-jvm:3.6.3",
+          "io.ktor:ktor-utils-jvm:3.6.3",
+          "io.ktor:ktor-websocket-serialization-jvm:3.6.3",
+          "io.ktor:ktor-websockets-jvm:3.6.3"
         ],
         "ios": [
-          "io.ktor:ktor-client-content-negotiation-iosarm64:3.5.1",
-          "io.ktor:ktor-client-core-iosarm64:3.5.1",
-          "io.ktor:ktor-client-darwin-iosarm64:3.5.1",
-          "io.ktor:ktor-client-websockets-iosarm64:3.5.1",
-          "io.ktor:ktor-events-iosarm64:3.5.1",
-          "io.ktor:ktor-http-cio-iosarm64:3.5.1",
-          "io.ktor:ktor-http-iosarm64:3.5.1",
-          "io.ktor:ktor-io-iosarm64:3.5.1",
-          "io.ktor:ktor-network-iosarm64:3.5.1",
-          "io.ktor:ktor-network-tls-iosarm64:3.5.1",
-          "io.ktor:ktor-serialization-iosarm64:3.5.1",
-          "io.ktor:ktor-serialization-kotlinx-iosarm64:3.5.1",
-          "io.ktor:ktor-serialization-kotlinx-json-iosarm64:3.5.1",
-          "io.ktor:ktor-sse-iosarm64:3.5.1",
-          "io.ktor:ktor-utils-iosarm64:3.5.1",
-          "io.ktor:ktor-websocket-serialization-iosarm64:3.5.1",
-          "io.ktor:ktor-websockets-iosarm64:3.5.1"
+          "io.ktor:ktor-client-content-negotiation-iosarm64:3.6.3",
+          "io.ktor:ktor-client-core-iosarm64:3.6.3",
+          "io.ktor:ktor-client-darwin-iosarm64:3.6.3",
+          "io.ktor:ktor-client-websockets-iosarm64:3.6.3",
+          "io.ktor:ktor-events-iosarm64:3.6.3",
+          "io.ktor:ktor-http-cio-iosarm64:3.6.3",
+          "io.ktor:ktor-http-iosarm64:3.6.3",
+          "io.ktor:ktor-io-iosarm64:3.6.3",
+          "io.ktor:ktor-network-iosarm64:3.6.3",
+          "io.ktor:ktor-network-tls-iosarm64:3.6.3",
+          "io.ktor:ktor-openapi-schema-iosarm64:3.6.3",
+          "io.ktor:ktor-serialization-iosarm64:3.6.3",
+          "io.ktor:ktor-serialization-kotlinx-iosarm64:3.6.3",
+          "io.ktor:ktor-serialization-kotlinx-json-iosarm64:3.6.3",
+          "io.ktor:ktor-sse-iosarm64:3.6.3",
+          "io.ktor:ktor-utils-iosarm64:3.6.3",
+          "io.ktor:ktor-websocket-serialization-iosarm64:3.6.3",
+          "io.ktor:ktor-websockets-iosarm64:3.6.3"
         ]
       }
     },
@@ -1417,7 +1419,7 @@
     {
       "id": "okhttp",
       "name": "OkHttp",
-      "version": "5.3.2",
+      "version": "5.5.1",
       "platforms": [
         "android"
       ],
@@ -1429,7 +1431,7 @@
       ],
       "modules": {
         "android": [
-          "com.squareup.okhttp3:okhttp-android:5.3.2"
+          "com.squareup.okhttp3:okhttp-android:5.5.1"
         ]
       },
       "remark": "Includes a file from Apache HttpComponents (The Apache Software Foundation, Apache-2.0)."
@@ -1437,7 +1439,7 @@
     {
       "id": "okio",
       "name": "Okio",
-      "version": "3.17.0",
+      "version": "3.18.2",
       "platforms": [
         "android"
       ],
@@ -1449,7 +1451,7 @@
       ],
       "modules": {
         "android": [
-          "com.squareup.okio:okio-jvm:3.17.0"
+          "com.squareup.okio:okio-jvm:3.18.2"
         ]
       }
     },
@@ -1472,7 +1474,7 @@
     {
       "id": "public-suffix-list",
       "name": "Public Suffix List",
-      "version": "okhttp 5.3.2",
+      "version": "okhttp 5.5.1",
       "platforms": [
         "android"
       ],
@@ -1483,7 +1485,7 @@
         "MPL-2.0.txt"
       ],
       "embeddedIn": "okhttp",
-      "remark": "Upstream publishes no copyright line. The app contains this data in the compact form that OkHttp generates. The source form is available under MPL-2.0 from https://publicsuffix.org/list/public_suffix_list.dat and https://github.com/square/okhttp/tree/parent-5.3.2."
+      "remark": "Upstream publishes no copyright line. The app contains this data in the compact form that OkHttp generates. The source form is available under MPL-2.0 from https://publicsuffix.org/list/public_suffix_list.dat and https://github.com/square/okhttp/tree/parent-5.5.1."
     },
     {
       "id": "rxswift",
@@ -1507,7 +1509,7 @@
     {
       "id": "slf4j",
       "name": "SLF4J API",
-      "version": "2.0.18",
+      "version": "2.0.20",
       "platforms": [
         "android"
       ],
@@ -1519,7 +1521,7 @@
       ],
       "modules": {
         "android": [
-          "org.slf4j:slf4j-api:2.0.18"
+          "org.slf4j:slf4j-api:2.0.20"
         ]
       }
     },
@@ -1553,7 +1555,7 @@
     {
       "id": "swift-async-dns-resolver",
       "name": "SwiftAsyncDNSResolver",
-      "version": "dns-sd-kt 1.1.0",
+      "version": "dns-sd-kt 1.1.2",
       "platforms": [
         "ios"
       ],
@@ -1570,7 +1572,7 @@
     {
       "id": "threetenbp",
       "name": "ThreeTen backport",
-      "version": "kotlin 2.5.0, kotlinx-datetime 0.8.0",
+      "version": "kotlin 2.5.0, kotlinx-datetime 0.9.1",
       "platforms": [
         "android",
         "ios"
@@ -1666,6 +1668,63 @@
       "modules": {
         "android": [
           "androidx.graphics:graphics-shapes-android:1.0.1"
+        ]
+      }
+    },
+    {
+      "id": "kaml",
+      "name": "Kaml",
+      "version": "0.79.0",
+      "platforms": [
+        "android"
+      ],
+      "licence": "Apache-2.0",
+      "copyright": "See project repository",
+      "url": "https://github.com/charleskorn/kaml",
+      "texts": [
+        "Apache-2.0.txt"
+      ],
+      "modules": {
+        "android": [
+          "com.charleskorn.kaml:kaml-jvm:0.79.0"
+        ]
+      }
+    },
+    {
+      "id": "snakeyaml-engine-kmp",
+      "name": "SnakeYAML Engine KMP",
+      "version": "3.1.1",
+      "platforms": [
+        "android"
+      ],
+      "licence": "Apache-2.0",
+      "copyright": "See project repository",
+      "url": "https://github.com/krzema12/snakeyaml-engine-kmp",
+      "texts": [
+        "Apache-2.0.txt"
+      ],
+      "modules": {
+        "android": [
+          "it.krzeminski:snakeyaml-engine-kmp-jvm:3.1.1"
+        ]
+      }
+    },
+    {
+      "id": "urlencoder",
+      "name": "UrlEncoder",
+      "version": "1.6.0",
+      "platforms": [
+        "android"
+      ],
+      "licence": "Apache-2.0",
+      "copyright": "See project repository",
+      "url": "https://github.com/ethauvin/urlencoder",
+      "texts": [
+        "Apache-2.0.txt"
+      ],
+      "modules": {
+        "android": [
+          "net.thauvin.erik.urlencoder:urlencoder-lib-jvm:1.6.0"
         ]
       }
     }
