@@ -1379,14 +1379,14 @@
       ],
       "modules": {
         "android": [
-          "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.11.0",
-          "org.jetbrains.kotlinx:kotlinx-serialization-json-io-jvm:1.11.0",
-          "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.11.0"
+          "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.13.0",
+          "org.jetbrains.kotlinx:kotlinx-serialization-json-io-jvm:1.13.0",
+          "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.13.0"
         ],
         "ios": [
-          "org.jetbrains.kotlinx:kotlinx-serialization-core-iosarm64:1.11.0",
+          "org.jetbrains.kotlinx:kotlinx-serialization-core-iosarm64:1.13.0",
           "org.jetbrains.kotlinx:kotlinx-serialization-json-io-iosarm64:1.11.0",
-          "org.jetbrains.kotlinx:kotlinx-serialization-json-iosarm64:1.11.0"
+          "org.jetbrains.kotlinx:kotlinx-serialization-json-iosarm64:1.13.0"
         ]
       }
     },

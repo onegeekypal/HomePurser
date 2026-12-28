@@ -2,7 +2,7 @@
 agp = "9.4.1"
 koin = "4.2.2"
 kotlinxCoroutinesTest = "1.11.0"
-kotlinxSerializationJson = "1.11.0"
+kotlinxSerializationJson = "1.13.0"
 ktor = "3.5.1"
 kstore = "1.1.0"
 navigationCompose = "2.10.2"
