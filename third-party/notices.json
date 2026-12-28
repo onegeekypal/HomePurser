@@ -179,7 +179,7 @@
     {
       "id": "androidx-collection",
       "name": "AndroidX collection",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "platforms": [
         "android"
       ],
@@ -191,15 +191,15 @@
       ],
       "modules": {
         "android": [
-          "androidx.collection:collection-jvm:1.5.0",
-          "androidx.collection:collection-ktx:1.5.0"
+          "androidx.collection:collection-jvm:1.6.0",
+          "androidx.collection:collection-ktx:1.6.0"
         ]
       }
     },
     {
       "id": "androidx-compose-animation",
       "name": "AndroidX compose.animation",
-      "version": "1.10.5",
+      "version": "1.12.0",
       "platforms": [
         "android"
       ],
@@ -211,15 +211,15 @@
       ],
       "modules": {
         "android": [
-          "androidx.compose.animation:animation-android:1.10.5",
-          "androidx.compose.animation:animation-core-android:1.10.5"
+          "androidx.compose.animation:animation-android:1.12.0",
+          "androidx.compose.animation:animation-core-android:1.12.0"
         ]
       }
     },
     {
       "id": "androidx-compose-foundation",
       "name": "AndroidX compose.foundation",
-      "version": "1.10.5",
+      "version": "1.12.0",
       "platforms": [
         "android"
       ],
@@ -231,8 +231,8 @@
       ],
       "modules": {
         "android": [
-          "androidx.compose.foundation:foundation-android:1.10.5",
-          "androidx.compose.foundation:foundation-layout-android:1.10.5"
+          "androidx.compose.foundation:foundation-android:1.12.0",
+          "androidx.compose.foundation:foundation-layout-android:1.12.0"
         ]
       }
     },
@@ -259,7 +259,7 @@
     {
       "id": "androidx-compose-material-1.8.1",
       "name": "AndroidX compose.material",
-      "version": "1.8.1",
+      "version": "1.12.0",
       "platforms": [
         "android"
       ],
@@ -271,14 +271,14 @@
       ],
       "modules": {
         "android": [
-          "androidx.compose.material:material-ripple-android:1.8.1"
+          "androidx.compose.material:material-ripple-android:1.12.0"
         ]
       }
     },
     {
       "id": "androidx-compose-material3",
       "name": "AndroidX compose.material3",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "platforms": [
         "android"
       ],
@@ -290,14 +290,15 @@
       ],
       "modules": {
         "android": [
-          "androidx.compose.material3:material3-android:1.4.0"
+          "androidx.compose.material3:material3-android:1.5.0",
+          "androidx.compose.material3:material3-ripple-android:1.5.0"
         ]
       }
     },
     {
       "id": "androidx-compose-runtime",
       "name": "AndroidX compose.runtime",
-      "version": "1.11.4",
+      "version": "1.13.1",
       "platforms": [
         "android"
       ],
@@ -309,17 +310,17 @@
       ],
       "modules": {
         "android": [
-          "androidx.compose.runtime:runtime-android:1.11.4",
-          "androidx.compose.runtime:runtime-annotation-android:1.11.4",
-          "androidx.compose.runtime:runtime-retain-android:1.11.4",
-          "androidx.compose.runtime:runtime-saveable-android:1.11.4"
+          "androidx.compose.runtime:runtime-android:1.13.1",
+          "androidx.compose.runtime:runtime-annotation-android:1.13.1",
+          "androidx.compose.runtime:runtime-retain-android:1.13.1",
+          "androidx.compose.runtime:runtime-saveable-android:1.13.1"
         ]
       }
     },
     {
       "id": "androidx-compose-ui",
       "name": "AndroidX compose.ui",
-      "version": "1.11.4",
+      "version": "1.13.1",
       "platforms": [
         "android"
       ],
@@ -331,13 +332,13 @@
       ],
       "modules": {
         "android": [
-          "androidx.compose.ui:ui-android:1.11.4",
-          "androidx.compose.ui:ui-geometry-android:1.11.4",
-          "androidx.compose.ui:ui-graphics-android:1.11.4",
-          "androidx.compose.ui:ui-text-android:1.11.4",
-          "androidx.compose.ui:ui-tooling-preview-android:1.11.4",
-          "androidx.compose.ui:ui-unit-android:1.11.4",
-          "androidx.compose.ui:ui-util-android:1.11.4"
+          "androidx.compose.ui:ui-android:1.13.1",
+          "androidx.compose.ui:ui-geometry-android:1.13.1",
+          "androidx.compose.ui:ui-graphics-android:1.13.1",
+          "androidx.compose.ui:ui-text-android:1.13.1",
+          "androidx.compose.ui:ui-tooling-preview-android:1.13.1",
+          "androidx.compose.ui:ui-unit-android:1.13.1",
+          "androidx.compose.ui:ui-util-android:1.13.1"
         ]
       }
     },
@@ -439,25 +440,6 @@
       }
     },
     {
-      "id": "androidx-documentfile",
-      "name": "AndroidX documentfile",
-      "version": "1.0.0",
-      "platforms": [
-        "android"
-      ],
-      "licence": "Apache-2.0",
-      "copyright": "Copyright The Android Open Source Project",
-      "url": "https://github.com/androidx/androidx",
-      "texts": [
-        "Apache-2.0.txt"
-      ],
-      "modules": {
-        "android": [
-          "androidx.documentfile:documentfile:1.0.0"
-        ]
-      }
-    },
-    {
       "id": "androidx-drawerlayout",
       "name": "AndroidX drawerlayout",
       "version": "1.0.0",
@@ -477,28 +459,9 @@
       }
     },
     {
-      "id": "androidx-dynamicanimation",
-      "name": "AndroidX dynamicanimation",
-      "version": "1.0.0",
-      "platforms": [
-        "android"
-      ],
-      "licence": "Apache-2.0",
-      "copyright": "Copyright The Android Open Source Project",
-      "url": "https://github.com/androidx/androidx",
-      "texts": [
-        "Apache-2.0.txt"
-      ],
-      "modules": {
-        "android": [
-          "androidx.dynamicanimation:dynamicanimation:1.0.0"
-        ]
-      }
-    },
-    {
       "id": "androidx-emoji2",
       "name": "AndroidX emoji2",
-      "version": "1.4.0",
+      "version": "1.7.0",
       "platforms": [
         "android"
       ],
@@ -510,8 +473,8 @@
       ],
       "modules": {
         "android": [
-          "androidx.emoji2:emoji2-views-helper:1.4.0",
-          "androidx.emoji2:emoji2:1.4.0"
+          "androidx.emoji2:emoji2-views-helper:1.7.0",
+          "androidx.emoji2:emoji2:1.7.0"
         ]
       }
     },
@@ -557,7 +520,7 @@
     {
       "id": "androidx-graphics",
       "name": "AndroidX graphics",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "platforms": [
         "android"
       ],
@@ -569,7 +532,7 @@
       ],
       "modules": {
         "android": [
-          "androidx.graphics:graphics-path:1.0.1"
+          "androidx.graphics:graphics-path:1.1.0"
         ]
       }
     },
@@ -589,25 +552,6 @@
       "modules": {
         "android": [
           "androidx.interpolator:interpolator:1.0.0"
-        ]
-      }
-    },
-    {
-      "id": "androidx-legacy",
-      "name": "AndroidX legacy",
-      "version": "1.0.0",
-      "platforms": [
-        "android"
-      ],
-      "licence": "Apache-2.0",
-      "copyright": "Copyright The Android Open Source Project",
-      "url": "https://github.com/androidx/androidx",
-      "texts": [
-        "Apache-2.0.txt"
-      ],
-      "modules": {
-        "android": [
-          "androidx.legacy:legacy-support-core-utils:1.0.0"
         ]
       }
     },
@@ -682,25 +626,6 @@
       }
     },
     {
-      "id": "androidx-localbroadcastmanager",
-      "name": "AndroidX localbroadcastmanager",
-      "version": "1.0.0",
-      "platforms": [
-        "android"
-      ],
-      "licence": "Apache-2.0",
-      "copyright": "Copyright The Android Open Source Project",
-      "url": "https://github.com/androidx/androidx",
-      "texts": [
-        "Apache-2.0.txt"
-      ],
-      "modules": {
-        "android": [
-          "androidx.localbroadcastmanager:localbroadcastmanager:1.0.0"
-        ]
-      }
-    },
-    {
       "id": "androidx-navigation",
       "name": "AndroidX navigation",
       "version": "2.10.2",
@@ -738,25 +663,6 @@
         "android": [
           "androidx.navigationevent:navigationevent-android:1.1.2",
           "androidx.navigationevent:navigationevent-compose-android:1.1.2"
-        ]
-      }
-    },
-    {
-      "id": "androidx-print",
-      "name": "AndroidX print",
-      "version": "1.0.0",
-      "platforms": [
-        "android"
-      ],
-      "licence": "Apache-2.0",
-      "copyright": "Copyright The Android Open Source Project",
-      "url": "https://github.com/androidx/androidx",
-      "texts": [
-        "Apache-2.0.txt"
-      ],
-      "modules": {
-        "android": [
-          "androidx.print:print:1.0.0"
         ]
       }
     },
@@ -873,25 +779,6 @@
       "modules": {
         "android": [
           "androidx.tracing:tracing:1.2.0"
-        ]
-      }
-    },
-    {
-      "id": "androidx-transition",
-      "name": "AndroidX transition",
-      "version": "1.6.0",
-      "platforms": [
-        "android"
-      ],
-      "licence": "Apache-2.0",
-      "copyright": "Copyright The Android Open Source Project",
-      "url": "https://github.com/androidx/androidx",
-      "texts": [
-        "Apache-2.0.txt"
-      ],
-      "modules": {
-        "android": [
-          "androidx.transition:transition:1.6.0"
         ]
       }
     },
@@ -1762,6 +1649,25 @@
         "BSL-1.0.txt"
       ],
       "embeddedIn": "kotlin"
+    },
+    {
+      "id": "androidx-graphics-shapes",
+      "name": "AndroidX Graphics Shapes",
+      "version": "1.0.1",
+      "platforms": [
+        "android"
+      ],
+      "licence": "Apache-2.0",
+      "copyright": "Copyright The Android Open Source Project",
+      "url": "https://github.com/androidx/androidx",
+      "texts": [
+        "Apache-2.0.txt"
+      ],
+      "modules": {
+        "android": [
+          "androidx.graphics:graphics-shapes-android:1.0.1"
+        ]
+      }
     }
   ]
 }

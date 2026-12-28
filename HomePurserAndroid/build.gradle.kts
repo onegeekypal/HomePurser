@@ -25,7 +25,9 @@ fun privateValue(name: String): String =
 
 project.extensions.configure<ApplicationExtension>("android") {
     namespace = "pl.onegeekypal.homepurser.android"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     defaultConfig {
         // Placeholder: the real ID stays out of the repository. See docs/ANDROID_OAUTH_SETUP.md.
