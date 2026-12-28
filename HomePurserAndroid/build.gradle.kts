@@ -86,8 +86,6 @@ project.extensions.configure<ApplicationExtension>("android") {
     lint {
         abortOnError = true
         warningsAsErrors = false
-        // Dependency updates are tracked separately from source-quality checks.
-        disable += setOf("AndroidGradlePluginVersion", "GradleDependency", "NewerVersionAvailable")
     }
 }
 
