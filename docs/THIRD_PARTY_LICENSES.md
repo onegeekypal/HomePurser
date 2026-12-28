@@ -35,9 +35,9 @@ Not covered because it does not ship: test dependencies, debug-only dependencies
 <!-- components:start -->
 | Component | Version | Android | iOS | Licence | Texts |
 | --- | --- | --- | --- | --- | --- |
-| [Accompanist Drawable Painter](https://github.com/google/accompanist) | 0.32.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [Accompanist Drawable Painter](https://github.com/google/accompanist) | 0.37.3 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX activity](https://github.com/androidx/androidx) | 1.13.1 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
-| [AndroidX annotation](https://github.com/androidx/androidx) | 1.10.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [AndroidX annotation](https://github.com/androidx/androidx) | 1.11.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX annotation](https://github.com/androidx/androidx) | 1.4.1 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX annotation](https://github.com/androidx/androidx) | 1.9.1 |  | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX appcompat](https://github.com/androidx/androidx) | 1.7.1 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
@@ -45,8 +45,8 @@ Not covered because it does not ship: test dependencies, debug-only dependencies
 | [AndroidX autofill](https://github.com/androidx/androidx) | 1.0.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX browser](https://github.com/androidx/androidx) | 1.10.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX collection](https://github.com/androidx/androidx) | 1.6.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
-| [AndroidX compose.animation](https://github.com/androidx/androidx) | 1.12.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
-| [AndroidX compose.foundation](https://github.com/androidx/androidx) | 1.12.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [AndroidX compose.animation](https://github.com/androidx/androidx) | 1.13.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [AndroidX compose.foundation](https://github.com/androidx/androidx) | 1.13.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX compose.material](https://github.com/androidx/androidx) | 1.7.8 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX compose.material](https://github.com/androidx/androidx) | 1.12.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX compose.material3](https://github.com/androidx/androidx) | 1.5.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
@@ -59,7 +59,7 @@ Not covered because it does not ship: test dependencies, debug-only dependencies
 | [AndroidX customview](https://github.com/androidx/androidx) | 1.0.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX drawerlayout](https://github.com/androidx/androidx) | 1.0.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX emoji2](https://github.com/androidx/androidx) | 1.7.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
-| [AndroidX exifinterface](https://github.com/androidx/androidx) | 1.3.7 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [AndroidX exifinterface](https://github.com/androidx/androidx) | 1.4.2 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX fragment](https://github.com/androidx/androidx) | 1.8.9 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX graphics](https://github.com/androidx/androidx) | 1.1.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX interpolator](https://github.com/androidx/androidx) | 1.0.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
@@ -68,7 +68,7 @@ Not covered because it does not ship: test dependencies, debug-only dependencies
 | [AndroidX loader](https://github.com/androidx/androidx) | 1.0.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX navigation](https://github.com/androidx/androidx) | 2.10.2 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX navigationevent](https://github.com/androidx/androidx) | 1.1.2 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
-| [AndroidX profileinstaller](https://github.com/androidx/androidx) | 1.4.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [AndroidX profileinstaller](https://github.com/androidx/androidx) | 1.4.1 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX resourceinspection](https://github.com/androidx/androidx) | 1.0.1 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX savedstate](https://github.com/androidx/androidx) | 1.5.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX security](https://github.com/androidx/androidx) | 1.1.0-alpha06 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
@@ -78,7 +78,7 @@ Not covered because it does not ship: test dependencies, debug-only dependencies
 | [AndroidX versionedparcelable](https://github.com/androidx/androidx) | 1.1.1 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX viewpager](https://github.com/androidx/androidx) | 1.0.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX window](https://github.com/androidx/androidx) | 1.5.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
-| [Coil](https://github.com/coil-kt/coil) | 2.7.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [Coil](https://github.com/coil-kt/coil) | 3.7.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [dns-sd-kt](https://github.com/Appstractive/dns-sd-kt) | 1.1.2 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [Gson](https://github.com/google/gson) | 2.8.9 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [Guava ListenableFuture](https://github.com/google/guava) | 1.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
@@ -103,10 +103,11 @@ Not covered because it does not ship: test dependencies, debug-only dependencies
 | [SLF4J API](https://github.com/qos-ch/slf4j) | 2.0.20 | yes |  | MIT | [slf4j](../third-party/texts/slf4j.txt) |
 | [Stately](https://github.com/touchlab/Stately) | 2.1.0 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [Tink Cryptography API for Android](https://github.com/tink-crypto/tink-java) | 1.8.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
-| [AndroidX Graphics Shapes](https://github.com/androidx/androidx) | 1.0.1 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [AndroidX Graphics Shapes](https://github.com/androidx/androidx) | 1.1.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [Kaml](https://github.com/charleskorn/kaml) | 0.79.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [SnakeYAML Engine KMP](https://github.com/krzema12/snakeyaml-engine-kmp) | 3.1.1 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [UrlEncoder](https://github.com/ethauvin/urlencoder) | 1.6.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [Compose Multiplatform](https://github.com/JetBrains/compose-multiplatform) | 1.13.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 <!-- components:end -->
 
 ## Code copied into those components
