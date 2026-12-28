@@ -4,7 +4,7 @@
     {
       "id": "accompanist",
       "name": "Accompanist Drawable Painter",
-      "version": "0.32.0",
+      "version": "0.37.3",
       "platforms": [
         "android"
       ],
@@ -16,7 +16,7 @@
       ],
       "modules": {
         "android": [
-          "com.google.accompanist:accompanist-drawablepainter:0.32.0"
+          "com.google.accompanist:accompanist-drawablepainter:0.37.3"
         ]
       }
     },
@@ -44,7 +44,7 @@
     {
       "id": "androidx-annotation-1.10.0",
       "name": "AndroidX annotation",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "platforms": [
         "android"
       ],
@@ -56,7 +56,7 @@
       ],
       "modules": {
         "android": [
-          "androidx.annotation:annotation-jvm:1.10.0"
+          "androidx.annotation:annotation-jvm:1.11.0"
         ]
       }
     },
@@ -199,7 +199,7 @@
     {
       "id": "androidx-compose-animation",
       "name": "AndroidX compose.animation",
-      "version": "1.12.0",
+      "version": "1.13.0",
       "platforms": [
         "android"
       ],
@@ -211,15 +211,15 @@
       ],
       "modules": {
         "android": [
-          "androidx.compose.animation:animation-android:1.12.0",
-          "androidx.compose.animation:animation-core-android:1.12.0"
+          "androidx.compose.animation:animation-android:1.13.0",
+          "androidx.compose.animation:animation-core-android:1.13.0"
         ]
       }
     },
     {
       "id": "androidx-compose-foundation",
       "name": "AndroidX compose.foundation",
-      "version": "1.12.0",
+      "version": "1.13.0",
       "platforms": [
         "android"
       ],
@@ -231,8 +231,8 @@
       ],
       "modules": {
         "android": [
-          "androidx.compose.foundation:foundation-android:1.12.0",
-          "androidx.compose.foundation:foundation-layout-android:1.12.0"
+          "androidx.compose.foundation:foundation-android:1.13.0",
+          "androidx.compose.foundation:foundation-layout-android:1.13.0"
         ]
       }
     },
@@ -481,7 +481,7 @@
     {
       "id": "androidx-exifinterface",
       "name": "AndroidX exifinterface",
-      "version": "1.3.7",
+      "version": "1.4.2",
       "platforms": [
         "android"
       ],
@@ -493,7 +493,7 @@
       ],
       "modules": {
         "android": [
-          "androidx.exifinterface:exifinterface:1.3.7"
+          "androidx.exifinterface:exifinterface:1.4.2"
         ]
       }
     },
@@ -669,7 +669,7 @@
     {
       "id": "androidx-profileinstaller",
       "name": "AndroidX profileinstaller",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "platforms": [
         "android"
       ],
@@ -681,7 +681,7 @@
       ],
       "modules": {
         "android": [
-          "androidx.profileinstaller:profileinstaller:1.4.0"
+          "androidx.profileinstaller:profileinstaller:1.4.1"
         ]
       }
     },
@@ -912,7 +912,7 @@
     {
       "id": "coil",
       "name": "Coil",
-      "version": "2.7.0",
+      "version": "3.7.0",
       "platforms": [
         "android"
       ],
@@ -924,10 +924,12 @@
       ],
       "modules": {
         "android": [
-          "io.coil-kt:coil-base:2.7.0",
-          "io.coil-kt:coil-compose-base:2.7.0",
-          "io.coil-kt:coil-compose:2.7.0",
-          "io.coil-kt:coil:2.7.0"
+          "io.coil-kt.coil3:coil-android:3.7.0",
+          "io.coil-kt.coil3:coil-compose-android:3.7.0",
+          "io.coil-kt.coil3:coil-compose-core-android:3.7.0",
+          "io.coil-kt.coil3:coil-core-android:3.7.0",
+          "io.coil-kt.coil3:coil-network-core-android:3.7.0",
+          "io.coil-kt.coil3:coil-network-okhttp-android:3.7.0"
         ]
       }
     },
@@ -1655,7 +1657,7 @@
     {
       "id": "androidx-graphics-shapes",
       "name": "AndroidX Graphics Shapes",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "platforms": [
         "android"
       ],
@@ -1667,7 +1669,7 @@
       ],
       "modules": {
         "android": [
-          "androidx.graphics:graphics-shapes-android:1.0.1"
+          "androidx.graphics:graphics-shapes-android:1.1.0"
         ]
       }
     },
@@ -1725,6 +1727,36 @@
       "modules": {
         "android": [
           "net.thauvin.erik.urlencoder:urlencoder-lib-jvm:1.6.0"
+        ]
+      }
+    },
+    {
+      "id": "jetbrains-compose",
+      "name": "Compose Multiplatform",
+      "version": "1.13.0",
+      "platforms": [
+        "android"
+      ],
+      "licence": "Apache-2.0",
+      "copyright": "Copyright JetBrains s.r.o.",
+      "url": "https://github.com/JetBrains/compose-multiplatform",
+      "texts": [
+        "Apache-2.0.txt"
+      ],
+      "modules": {
+        "android": [
+          "org.jetbrains.compose.animation:animation-android:1.13.0",
+          "org.jetbrains.compose.animation:animation-core-android:1.13.0",
+          "org.jetbrains.compose.foundation:foundation-android:1.13.0",
+          "org.jetbrains.compose.foundation:foundation-layout-android:1.13.0",
+          "org.jetbrains.compose.runtime:runtime-android:1.13.0",
+          "org.jetbrains.compose.runtime:runtime-saveable-android:1.13.0",
+          "org.jetbrains.compose.ui:ui-android:1.13.0",
+          "org.jetbrains.compose.ui:ui-geometry-android:1.13.0",
+          "org.jetbrains.compose.ui:ui-graphics-android:1.13.0",
+          "org.jetbrains.compose.ui:ui-text-android:1.13.0",
+          "org.jetbrains.compose.ui:ui-unit-android:1.13.0",
+          "org.jetbrains.compose.ui:ui-util-android:1.13.0"
         ]
       }
     }

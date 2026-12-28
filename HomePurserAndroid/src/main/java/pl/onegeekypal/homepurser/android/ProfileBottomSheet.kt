@@ -62,7 +62,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.DialogWindowProvider
 import androidx.core.view.WindowCompat
-import coil.compose.SubcomposeAsyncImage
+import coil3.compose.SubcomposeAsyncImage
 import pl.onegeekypal.homepurser.android.components.HPButton
 import pl.onegeekypal.homepurser.android.components.HPButtonVariant
 import pl.onegeekypal.homepurser.android.components.ListRow

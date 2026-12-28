@@ -104,6 +104,7 @@ dependencies {
     implementation(libs.icons.extended)
     implementation(libs.androidx.core.ktx)
     implementation(libs.coil.compose)
+    implementation(libs.coil.network.okhttp)
     debugImplementation(libs.compose.ui.tooling)
     debugImplementation(libs.compose.ui.test.manifest)
     testImplementation(kotlin("test-junit"))
