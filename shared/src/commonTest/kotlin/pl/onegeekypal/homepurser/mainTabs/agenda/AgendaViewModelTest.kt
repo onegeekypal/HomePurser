@@ -440,9 +440,8 @@ class AgendaViewModelTest {
 
     /**
      * Seeds the stores, creates the ViewModel and waits for its asynchronous init to finish.
-     * Loading the visibility set is the last observable step of init on the repository-less
-     * path, so [SENTINEL] (a device-scoped id) appearing in [AgendaViewModel.hiddenCalendarIds]
-     * marks that preferences have been applied too.
+     * The visibility sentinel confirms preferences were applied. Initialization still needs
+     * to publish the device window and finish restoring the cache.
      */
     private suspend fun TestScope.startedViewModel(
         preferences: AgendaPreferences = AgendaPreferences(),
@@ -453,7 +452,7 @@ class AgendaViewModelTest {
         AgendaVisibilityStore.save(null, deviceHidden)
         val viewModel = AgendaViewModel(repository = null).also(viewModels::add)
         viewModel.hiddenCalendarIds.awaitValue { it == deviceHidden }
-        runCurrent()
+        viewModel.awaitIdle()
         return viewModel
     }
 
