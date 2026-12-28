@@ -261,7 +261,7 @@ fun MainPageView(
             verticalArrangement = Arrangement.Center,
         ) {
             when (selectedTab) {
-                0 ->
+                0 -> {
                     if (isConfigured) {
                         DashboardPagesScreen(
                             viewModel = dashboardViewModel,
@@ -271,12 +271,24 @@ fun MainPageView(
                     } else {
                         NotConfiguredContent()
                     }
+                }
 
-                1 -> AgendaScreen(viewModel = agendaViewModel, avatar = avatarButton)
-                2 -> RegistriesPlaceholder()
-                3 -> ServersView(discoveryViewModel = discoveryViewModel, appViewModel = appViewModel)
+                1 -> {
+                    AgendaScreen(viewModel = agendaViewModel, avatar = avatarButton)
+                }
 
-                4 -> MessagesPlaceholder()
+                2 -> {
+                    RegistriesPlaceholder()
+                }
+
+                3 -> {
+                    ServersView(discoveryViewModel = discoveryViewModel, appViewModel = appViewModel)
+                }
+
+                4 -> {
+                    MessagesPlaceholder()
+                }
+
                 else -> {}
             }
         }

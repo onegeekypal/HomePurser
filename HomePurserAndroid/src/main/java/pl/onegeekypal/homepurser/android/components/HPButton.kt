@@ -62,13 +62,19 @@ fun HPButton(
         }
     }
     when (variant) {
-        HPButtonVariant.Primary ->
+        HPButtonVariant.Primary -> {
             Button(onClick, sized, enabled, shape = Radius.pill) { content() }
-        HPButtonVariant.Secondary ->
+        }
+
+        HPButtonVariant.Secondary -> {
             OutlinedButton(onClick, sized, enabled, shape = Radius.pill) { content() }
-        HPButtonVariant.Tonal ->
+        }
+
+        HPButtonVariant.Tonal -> {
             FilledTonalButton(onClick, sized, enabled, shape = Radius.pill) { content() }
-        HPButtonVariant.Destructive ->
+        }
+
+        HPButtonVariant.Destructive -> {
             Button(
                 onClick,
                 sized,
@@ -80,5 +86,6 @@ fun HPButton(
                         contentColor = HomePurserTheme.colors.attention.ink,
                     ),
             ) { content() }
+        }
     }
 }

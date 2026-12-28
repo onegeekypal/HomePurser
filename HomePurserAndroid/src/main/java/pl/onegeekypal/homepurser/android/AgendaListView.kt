@@ -240,12 +240,18 @@ private fun ListRow(
     ) {
         Column(Modifier.width(48.dp)) {
             when {
-                item.allDay -> TimeText("All day")
+                item.allDay -> {
+                    TimeText("All day")
+                }
+
                 item is AgendaItem.Event -> {
                     TimeText(agendaTime(item.startHour, item.startMinute))
                     TimeText(agendaTime(item.endHour, item.endMinute), secondary = true)
                 }
-                item is AgendaItem.Todo -> TimeText(agendaTime(item.dueHour, item.dueMinute))
+
+                item is AgendaItem.Todo -> {
+                    TimeText(agendaTime(item.dueHour, item.dueMinute))
+                }
             }
         }
         if (item is AgendaItem.Todo) {

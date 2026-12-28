@@ -121,10 +121,17 @@ fun LazyListScope.backgroundSettingsItems(
                 style = style,
                 preview =
                     when {
-                        style.isAbstract -> AbstractPalettes.colors(prefs.palette)
-                        style == BackgroundStyle.Sky ->
+                        style.isAbstract -> {
+                            AbstractPalettes.colors(prefs.palette)
+                        }
+
+                        style == BackgroundStyle.Sky -> {
                             AbstractPalettes.sky(state.background.sky ?: SkyPalette.colors(clearDay))
-                        else -> AbstractPalettes.plain
+                        }
+
+                        else -> {
+                            AbstractPalettes.plain
+                        }
                     },
                 selected = prefs.style == style,
             ) { viewModel.setStyle(style) }
