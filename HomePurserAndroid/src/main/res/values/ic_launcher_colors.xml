@@ -1,0 +1,13 @@
+<resources>
+    <!-- Match the gradient stops in HomePurser.icon. The tray and cufflink share the Lights gold. -->
+    <color name="ic_launcher_background_top">#FFFFFF</color>
+    <color name="ic_launcher_background_bottom">#DCEBFF</color>
+    <color name="ic_launcher_house_top">#2F7FE6</color>
+    <color name="ic_launcher_house_bottom">#004A9F</color>
+    <color name="ic_launcher_glove_top">#6FB1FF</color>
+    <color name="ic_launcher_glove_bottom">#0062D6</color>
+    <color name="ic_launcher_cuff_top">#17345F</color>
+    <color name="ic_launcher_cuff_bottom">#0B1F3A</color>
+    <color name="ic_launcher_gold_top">#FFEDB8</color>
+    <color name="ic_launcher_gold_bottom">#B98200</color>
+</resources>
