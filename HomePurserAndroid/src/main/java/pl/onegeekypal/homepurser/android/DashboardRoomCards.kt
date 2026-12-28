@@ -528,13 +528,20 @@ private fun RoomQuickButton(
                 .clip(CircleShape)
                 .background(
                     when {
-                        active -> tint
-                        onFilled ->
+                        active -> {
+                            tint
+                        }
+
+                        onFilled -> {
                             room.accent
                                 .colors()
                                 .ink
                                 .copy(alpha = 0.08f)
-                        else -> tokens.text.copy(alpha = 0.07f)
+                        }
+
+                        else -> {
+                            tokens.text.copy(alpha = 0.07f)
+                        }
                     },
                 ),
             contentAlignment = Alignment.Center,

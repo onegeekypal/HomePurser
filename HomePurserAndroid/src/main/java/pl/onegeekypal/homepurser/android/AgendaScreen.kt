@@ -318,7 +318,8 @@ fun AgendaScreen(
                             grid(Modifier.padding(horizontal = DashboardDesign.spaceM))
                         }
                     }
-                    CalendarViewMode.MONTH ->
+
+                    CalendarViewMode.MONTH -> {
                         AgendaCard(
                             Modifier.padding(horizontal = DashboardDesign.spaceM).padding(bottom = floatingInset),
                         ) {
@@ -332,7 +333,9 @@ fun AgendaScreen(
                                 onSelectItem = { detailItem = it },
                             )
                         }
-                    CalendarViewMode.YEAR ->
+                    }
+
+                    CalendarViewMode.YEAR -> {
                         Box(Modifier.padding(bottom = AgendaUi.floatingInset)) {
                             AgendaYearPager(
                                 items = windowItems,
@@ -345,7 +348,9 @@ fun AgendaScreen(
                                 },
                             )
                         }
-                    CalendarViewMode.AGENDA ->
+                    }
+
+                    CalendarViewMode.AGENDA -> {
                         AgendaListView(
                             items = windowItems,
                             today = today,
@@ -356,6 +361,7 @@ fun AgendaScreen(
                             onLoadMorePast = viewModel::loadMoreAgendaPast,
                             onLoadMoreFuture = viewModel::loadMoreAgendaFuture,
                         )
+                    }
                 }
             }
         }

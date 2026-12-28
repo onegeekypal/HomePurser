@@ -690,12 +690,14 @@ private fun DeviceDetailSheet(
                 }
             }
             when {
-                !page.isConnected ->
+                !page.isConnected -> {
                     Text(
                         "Offline. Controls unavailable.",
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
-                card.actionStatus == CardActionStatus.Failed ->
+                }
+
+                card.actionStatus == CardActionStatus.Failed -> {
                     Column {
                         Text(
                             card.actionError ?: "Command failed",
@@ -715,6 +717,7 @@ private fun DeviceDetailSheet(
                             ) { Text("Dismiss") }
                         }
                     }
+                }
             }
             if (card.kind in setOf(DashboardCardKind.Light, DashboardCardKind.Fan, DashboardCardKind.Cover) &&
                 card.percentage != null
@@ -882,12 +885,22 @@ private fun DashboardAttentionCategory.label(): String =
 
 private fun DashboardNavigationEntryUiState.icon(): ImageVector =
     when (route.kind) {
-        DashboardRouteKind.Home -> Icons.Default.Home
-        DashboardRouteKind.Room -> roomIcon(icon)
-        DashboardRouteKind.Category ->
+        DashboardRouteKind.Home -> {
+            Icons.Default.Home
+        }
+
+        DashboardRouteKind.Room -> {
+            roomIcon(icon)
+        }
+
+        DashboardRouteKind.Category -> {
             DashboardCategory.entries.firstOrNull { it.name == route.id }?.icon()
                 ?: Icons.Default.Dashboard
-        DashboardRouteKind.Custom -> dashboardIcon(icon)
+        }
+
+        DashboardRouteKind.Custom -> {
+            dashboardIcon(icon)
+        }
     }
 
 /** Home Assistant area icons (`mdi:…`) to the closest Material icon. */

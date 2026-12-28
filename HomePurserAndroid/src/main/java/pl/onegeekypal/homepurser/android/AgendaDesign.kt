@@ -158,13 +158,25 @@ internal fun agendaDateLabel(
         skeleton: String,
     ) = day.toLocalDate().format(DateTimeFormatter.ofPattern(pattern(skeleton), locale))
     return when (range.kind) {
-        AgendaDateRangeKind.DAY -> format(range.start, "EEEdMMM")
+        AgendaDateRangeKind.DAY -> {
+            format(range.start, "EEEdMMM")
+        }
+
         AgendaDateRangeKind.DAYS -> {
             val from = if (range.isWithinOneMonth) format(range.start, "d") else format(range.start, "dMMM")
             "$from – ${format(range.end, "dMMM")}"
         }
-        AgendaDateRangeKind.MONTH -> format(range.start, "MMMy")
-        AgendaDateRangeKind.YEAR -> format(range.start, "y")
-        AgendaDateRangeKind.UPCOMING -> "Upcoming"
+
+        AgendaDateRangeKind.MONTH -> {
+            format(range.start, "MMMy")
+        }
+
+        AgendaDateRangeKind.YEAR -> {
+            format(range.start, "y")
+        }
+
+        AgendaDateRangeKind.UPCOMING -> {
+            "Upcoming"
+        }
     }
 }

@@ -509,14 +509,24 @@ internal fun formatNumber(value: Double): String =
 internal val DashboardCard.widgetIsActive: Boolean
     get() =
         when (kind) {
-            DashboardCardKind.Climate ->
+            DashboardCardKind.Climate -> {
                 (selectedMode ?: entityCard?.reportedState).let {
                     !it.isNullOrEmpty() &&
                         it != "off"
                 }
-            DashboardCardKind.Sensor, DashboardCardKind.Unavailable, DashboardCardKind.Unsupported -> false
-            DashboardCardKind.Lock -> entityCard?.reportedState == "unlocked"
-            else -> isOn == true
+            }
+
+            DashboardCardKind.Sensor, DashboardCardKind.Unavailable, DashboardCardKind.Unsupported -> {
+                false
+            }
+
+            DashboardCardKind.Lock -> {
+                entityCard?.reportedState == "unlocked"
+            }
+
+            else -> {
+                isOn == true
+            }
         }
 
 /** The glyph colour of a device's role (DESIGN.md): blue, or lights, heating or security. */
@@ -525,10 +535,19 @@ internal fun DashboardCard.widgetTint(): Color = toneColors().glyph
 
 internal fun DashboardCard.widgetIcon(): ImageVector =
     when (kind) {
-        DashboardCardKind.Light -> if (widgetIsActive) Icons.Default.Lightbulb else Icons.Outlined.Lightbulb
-        DashboardCardKind.Toggle -> Icons.Default.ToggleOn
-        DashboardCardKind.Fan -> Icons.Default.Air
-        DashboardCardKind.Cover ->
+        DashboardCardKind.Light -> {
+            if (widgetIsActive) Icons.Default.Lightbulb else Icons.Outlined.Lightbulb
+        }
+
+        DashboardCardKind.Toggle -> {
+            Icons.Default.ToggleOn
+        }
+
+        DashboardCardKind.Fan -> {
+            Icons.Default.Air
+        }
+
+        DashboardCardKind.Cover -> {
             if ((percentage ?: 0) > 0 ||
                 entityCard?.reportedState == "open"
             ) {
@@ -536,8 +555,13 @@ internal fun DashboardCard.widgetIcon(): ImageVector =
             } else {
                 Icons.Default.BlindsClosed
             }
-        DashboardCardKind.Climate -> Icons.Default.Thermostat
-        DashboardCardKind.Lock ->
+        }
+
+        DashboardCardKind.Climate -> {
+            Icons.Default.Thermostat
+        }
+
+        DashboardCardKind.Lock -> {
             if (entityCard?.reportedState ==
                 "unlocked"
             ) {
@@ -545,6 +569,8 @@ internal fun DashboardCard.widgetIcon(): ImageVector =
             } else {
                 Icons.Default.Lock
             }
+        }
+
         DashboardCardKind.Sensor -> {
             when (entityCard?.deviceClass) {
                 "temperature" -> Icons.Default.Thermostat
@@ -555,6 +581,7 @@ internal fun DashboardCard.widgetIcon(): ImageVector =
                 else -> Icons.Default.Speed
             }
         }
+
         DashboardCardKind.BinarySensor -> {
             when (entityCard?.deviceClass) {
                 "door", "garage_door", "opening" -> Icons.Default.DoorFront
@@ -564,8 +591,14 @@ internal fun DashboardCard.widgetIcon(): ImageVector =
                 else -> Icons.Default.Sensors
             }
         }
-        DashboardCardKind.Unavailable -> Icons.Default.ErrorOutline
-        else -> Icons.Default.HelpOutline
+
+        DashboardCardKind.Unavailable -> {
+            Icons.Default.ErrorOutline
+        }
+
+        else -> {
+            Icons.Default.HelpOutline
+        }
     }
 
 /** Reported state as a short label, e.g. "Open", "Locked", "Heat / cool". */
@@ -603,18 +636,25 @@ internal fun DashboardCard.widgetStateText(): String {
                 "Off"
             }
         }
+
         DashboardCardKind.Cover -> {
             val percent = percentage
             if (percent != null && percent in 1..99) "${widgetStateLabel()} · $percent%" else widgetStateLabel()
         }
+
         DashboardCardKind.Climate -> {
             val mode = entityCard?.climate?.activity?.humanised() ?: widgetStateLabel()
             entityCard?.climate?.target?.let { "$mode · to ${formatNumber(it)}°" } ?: mode
         }
-        DashboardCardKind.Sensor ->
+
+        DashboardCardKind.Sensor -> {
             value?.let { "${formatNumber(it)}${unit?.let { u -> " $u" } ?: ""}" }
                 ?: widgetStateLabel()
-        else -> widgetStateLabel()
+        }
+
+        else -> {
+            widgetStateLabel()
+        }
     }
 }
 
@@ -636,7 +676,16 @@ internal fun DashboardCard.widgetShortStateText(): String =
                 "Off"
             }
         }
-        DashboardCardKind.Climate -> entityCard?.climate?.target?.let { "${formatNumber(it)}°" } ?: widgetStateLabel()
-        DashboardCardKind.Sensor -> value?.let { "${formatNumber(it)}${unit.orEmpty()}" } ?: widgetStateLabel()
-        else -> widgetStateLabel()
+
+        DashboardCardKind.Climate -> {
+            entityCard?.climate?.target?.let { "${formatNumber(it)}°" } ?: widgetStateLabel()
+        }
+
+        DashboardCardKind.Sensor -> {
+            value?.let { "${formatNumber(it)}${unit.orEmpty()}" } ?: widgetStateLabel()
+        }
+
+        else -> {
+            widgetStateLabel()
+        }
     }

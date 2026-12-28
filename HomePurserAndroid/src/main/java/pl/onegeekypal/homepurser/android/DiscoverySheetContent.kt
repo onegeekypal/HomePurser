@@ -184,7 +184,10 @@ fun DiscoverySheetContent(
                     Text(error, style = HomePurserType.footnote, color = HomePurserTheme.colors.attentionText)
                 }
                 when (auth.stage) {
-                    "validating", "verifying" -> Text("Checking the server and account…", style = HomePurserType.body)
+                    "validating", "verifying" -> {
+                        Text("Checking the server and account…", style = HomePurserType.body)
+                    }
+
                     "browser" -> {
                         Text(
                             "Complete sign-in in your browser, then return to HomePurser.",
@@ -194,7 +197,8 @@ fun DiscoverySheetContent(
                             Text("Cancel sign-in")
                         }
                     }
-                    "confirm" ->
+
+                    "confirm" -> {
                         auth.candidate?.let { candidate ->
                             Text(
                                 "Signed in as ${candidate.accountName} on ${candidate.serverName}.",
@@ -212,6 +216,7 @@ fun DiscoverySheetContent(
                                 Text("Cancel")
                             }
                         }
+                    }
                 }
             }
         }
