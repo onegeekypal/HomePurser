@@ -3,7 +3,7 @@
 
 ## Problem
 
-<!-- What was wrong or missing? Link the issue, for example "Fixes #12". Maintainer: "Fixes HP-NN" or "Part of HP-NN". -->
+<!-- What was wrong or missing? Link the issue, for example "Fixes #12". Maintainer: "Fixes HP-NN" moves the story to Verification on merge. Use "Part of HP-NN" for incremental work. -->
 
 ## What changes
 

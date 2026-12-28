@@ -9,11 +9,18 @@ HomePurser uses a fresh app identity. Install it alongside the previous app and 
 - The Home Assistant API and HTTPS callback path formats stay the same. Update your OAuth client metadata and hosted link associations for the fresh identity. Test Debug and Release sign-in against a test server before enabling a rollout. Keep the prior app's callback registration available if you still use it.
 - Fresh storage includes a new Android secure preferences name, iOS Keychain service and install marker, and avatar cache. The new bundle and application IDs also give the apps separate containers for the connection catalog, dashboard layouts, agenda cache, and preferences.
 
-## After the PR merges
+## Repository cutover
 
-1. Confirm trademark clearance, the merge, and authorization for the receiving slug with the maintainer. Record the active public repository ID, existing PRs and issues, branch and repository rules, required job names, Actions fork approvals, security settings, and Linear integration. Check slug availability with owner access.
-2. Rename the **active public repository** in place to `HomePurser`. Set the description to “HomePurser is an early work-in-progress, unofficial Home Assistant client for Android and iOS.” Suggested topics are `home-assistant`, `android`, `ios`, `kotlin-multiplatform`, `swiftui`, and `jetpack-compose`. Preserve the existing repository ID, history, and protections. The private archive is outside this rollout.
-3. Switch the live `unofficial-ha-client` links and commands in `README.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, and `.github/ISSUE_TEMPLATE/{config,bug_report}.yml` to the canonical slug. Update only verified remotes. A remote config can be shared by multiple worktrees. Retain Linear's `HP` issue key and verify the link on HP-56 and an existing PR.
-4. Verify the previous web and Git clone/fetch URLs, the canonical advisory and issue links, and CI on the renamed repository. Compare protection rules and required check names with the snapshot. Check external badges, hosted Actions consumers and Pages separately if present. Avoid reusing the former slug because it disables redirects. [GitHub rename behavior](https://docs.github.com/en/repositories/creating-and-managing-repositories/renaming-a-repository)
+- [PR #27](https://github.com/onegeekypal/HomePurser/pull/27) merged before the in-place rename to `onegeekypal/HomePurser`. The public repository kept ID `1495002260`, its `main` branch, and its pull request and issue history.
+- The previous `onegeekypal/unofficial-ha-client` URL redirects to the canonical repository. The old PR, issue, advisory and main tree URLs redirect too. Git reads against both URLs returned the same `main` commit. Keep the former slug available for redirects. [GitHub rename behavior](https://docs.github.com/en/repositories/creating-and-managing-repositories/renaming-a-repository)
+- The repository rulesets, collaborator access, Actions policy and fork approval, secret scanning and push protection, and Dependabot settings matched the pre-rename snapshot. The required checks are `Lint & policy`, `Android build & tests`, and `iOS build & tests`.
+- The GitHub integration resolves PR #27 at the canonical URL. Linear retains the `HP` key, and HP-56 is in Verification pending maintainer acceptance. The renamed repository's PR checks provide a hosted check of the cutover.
 
-If the repo rename fails validation, restore the former public slug and metadata, revert the link updates and verify remotes, checks and Linear again. If the fresh app setup fails, leave the prior installation available and roll back hosted callback changes as needed. App publication, production signing and hosted callback changes are separate actions.
+Existing clones can update their local origin after confirming it points to this repository. A remote can be shared by linked worktrees.
+
+```bash
+git remote set-url origin https://github.com/onegeekypal/HomePurser.git
+git ls-remote origin refs/heads/main
+```
+
+If validation reveals a cutover problem, coordinate any rollback with the maintainer. Restore the former public slug and metadata, revert the canonical link changes, and recheck remotes, protections, CI and Linear. Keep the previous app installed if the fresh setup needs rollback, and restore hosted callbacks as needed. App publication, production signing and hosted callback changes are separate actions.

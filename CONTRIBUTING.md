@@ -14,7 +14,7 @@ HomePurser is first and foremost a personal project. [onegeekypal](https://githu
 
 ## Before you start
 
-- **Bugs and ideas:** search the [issues](https://github.com/onegeekypal/unofficial-ha-client/issues) first, then use a template.
+- **Bugs and ideas:** search the [issues](https://github.com/onegeekypal/HomePurser/issues) first, then use a template.
 - **Larger changes:** open an issue before writing code, so you don't spend time on something that won't be merged. This includes new features, new dependencies and changes to the architecture or design.
 - **Small fixes:** go straight to a pull request.
 
@@ -131,8 +131,8 @@ finishes. In the workflow run, use the job's rerun control, or use the CLI.
 Look up the job's `databaseId` and pass it as `JOB_ID`.
 
 ```sh
-gh run view RUN_ID --repo onegeekypal/unofficial-ha-client --json jobs --jq '.jobs[] | {name, databaseId}'
-gh run rerun RUN_ID --repo onegeekypal/unofficial-ha-client --job JOB_ID
+gh run view RUN_ID --repo onegeekypal/HomePurser --json jobs --jq '.jobs[] | {name, databaseId}'
+gh run rerun RUN_ID --repo onegeekypal/HomePurser --job JOB_ID
 ```
 
 For a build, lint or test failure after execution starts, inspect the logs

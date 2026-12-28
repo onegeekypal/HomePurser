@@ -56,7 +56,7 @@ No Home Assistant token, API key or Firebase file is needed to build.
 ### Get the code
 
 ```bash
-git clone https://github.com/onegeekypal/unofficial-ha-client.git HomePurser
+git clone https://github.com/onegeekypal/HomePurser.git
 cd HomePurser
 ```
 
@@ -157,7 +157,7 @@ Where to read more:
 ## Contributing and support
 
 - [CONTRIBUTING.md](CONTRIBUTING.md): what to expect, and how to propose a change
-- [Issues](https://github.com/onegeekypal/unofficial-ha-client/issues): bugs and ideas, with no guaranteed reply
+- [Issues](https://github.com/onegeekypal/HomePurser/issues): bugs and ideas, with no guaranteed reply
 - [SECURITY.md](SECURITY.md): report a vulnerability privately, not in an issue
 - [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 
