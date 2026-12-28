@@ -1205,10 +1205,10 @@
       ],
       "modules": {
         "android": [
-          "com.rickclephas.kmp:kmp-observableviewmodel-core-android:1.1.1"
+          "com.rickclephas.kmp:kmp-observableviewmodel-core-android:1.1.0"
         ],
         "ios": [
-          "com.rickclephas.kmp:kmp-observableviewmodel-core-iosarm64:1.1.1"
+          "com.rickclephas.kmp:kmp-observableviewmodel-core-iosarm64:1.1.0"
         ]
       },
       "swiftPackage": {
@@ -1260,10 +1260,10 @@
         "android": [
           "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.10",
           "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.10",
-          "org.jetbrains.kotlin:kotlin-stdlib:2.5.0"
+          "org.jetbrains.kotlin:kotlin-stdlib:2.4.20"
         ],
         "ios": [
-          "org.jetbrains.kotlin:kotlin-stdlib:2.5.0"
+          "org.jetbrains.kotlin:kotlin-stdlib:2.4.20"
         ]
       }
     },
