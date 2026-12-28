@@ -79,7 +79,7 @@ Not covered because it does not ship: test dependencies, debug-only dependencies
 | [AndroidX viewpager](https://github.com/androidx/androidx) | 1.0.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX window](https://github.com/androidx/androidx) | 1.5.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [Coil](https://github.com/coil-kt/coil) | 2.7.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
-| [dns-sd-kt](https://github.com/Appstractive/dns-sd-kt) | 1.1.0 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [dns-sd-kt](https://github.com/Appstractive/dns-sd-kt) | 1.1.2 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [Gson](https://github.com/google/gson) | 2.8.9 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [Guava ListenableFuture](https://github.com/google/guava) | 1.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [JetBrains Java Annotations](https://github.com/JetBrains/java-annotations) | 23.0.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
@@ -88,22 +88,25 @@ Not covered because it does not ship: test dependencies, debug-only dependencies
 | [KMP-ObservableViewModel](https://github.com/rickclephas/KMP-ObservableViewModel) | 1.1.1 | yes | yes | MIT | [kmp-observableviewmodel](../third-party/texts/kmp-observableviewmodel.txt) |
 | [Koin](https://github.com/InsertKoinIO/koin) | 4.2.2 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [Kotlin standard library and Native runtime](https://github.com/JetBrains/kotlin) | 2.5.0 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-kotlin](../third-party/texts/NOTICE-kotlin.txt) |
-| [kotlinx-datetime](https://github.com/Kotlin/kotlinx-datetime) | 0.8.0 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
-| [kotlinx-io](https://github.com/Kotlin/kotlinx-io) | 0.9.1 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-kotlinx-io](../third-party/texts/NOTICE-kotlinx-io.txt) |
-| [kotlinx.atomicfu](https://github.com/Kotlin/kotlinx-atomicfu) | 0.32.1 |  | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-kotlinx-atomicfu](../third-party/texts/NOTICE-kotlinx-atomicfu.txt) |
+| [kotlinx-datetime](https://github.com/Kotlin/kotlinx-datetime) | 0.9.1 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [kotlinx-io](https://github.com/Kotlin/kotlinx-io) | 0.9.3 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-kotlinx-io](../third-party/texts/NOTICE-kotlinx-io.txt) |
+| [kotlinx.atomicfu](https://github.com/Kotlin/kotlinx-atomicfu) | 0.33.0 |  | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-kotlinx-atomicfu](../third-party/texts/NOTICE-kotlinx-atomicfu.txt) |
 | [kotlinx.coroutines](https://github.com/Kotlin/kotlinx.coroutines) | 1.11.0 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-kotlinx-coroutines](../third-party/texts/NOTICE-kotlinx-coroutines.txt) |
 | [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) | 1.11.0 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-kotlinx-serialization](../third-party/texts/NOTICE-kotlinx-serialization.txt) |
 | [KStore](https://github.com/xxfast/KStore) | 1.1.0 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
-| [Ktor client](https://github.com/ktorio/ktor) | 3.5.1 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [Ktor client](https://github.com/ktorio/ktor) | 3.6.3 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [KVault](https://github.com/Liftric/kvault) | 1.12.0 | yes | yes | MIT | [kvault](../third-party/texts/kvault.txt) |
 | [Nuke and NukeUI](https://github.com/kean/Nuke) | 13.2.3 |  | yes | MIT | [nuke](../third-party/texts/nuke.txt) |
-| [OkHttp](https://github.com/square/okhttp) | 5.3.2 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
-| [Okio](https://github.com/square/okio) | 3.17.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [OkHttp](https://github.com/square/okhttp) | 5.5.1 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [Okio](https://github.com/square/okio) | 3.18.2 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [RxSwift](https://github.com/ReactiveX/RxSwift) | 6.10.2 |  | yes | MIT | [rxswift](../third-party/texts/rxswift.txt) |
-| [SLF4J API](https://github.com/qos-ch/slf4j) | 2.0.18 | yes |  | MIT | [slf4j](../third-party/texts/slf4j.txt) |
+| [SLF4J API](https://github.com/qos-ch/slf4j) | 2.0.20 | yes |  | MIT | [slf4j](../third-party/texts/slf4j.txt) |
 | [Stately](https://github.com/touchlab/Stately) | 2.1.0 | yes | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [Tink Cryptography API for Android](https://github.com/tink-crypto/tink-java) | 1.8.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 | [AndroidX Graphics Shapes](https://github.com/androidx/androidx) | 1.0.1 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [Kaml](https://github.com/charleskorn/kaml) | 0.79.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [SnakeYAML Engine KMP](https://github.com/krzema12/snakeyaml-engine-kmp) | 3.1.1 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
+| [UrlEncoder](https://github.com/ethauvin/urlencoder) | 1.6.0 | yes |  | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt) |
 <!-- components:end -->
 
 ## Code copied into those components
@@ -117,9 +120,9 @@ Not covered because it does not ship: test dependencies, debug-only dependencies
 | [curve25519-donna](https://github.com/agl/curve25519-donna) | tink 1.8.0 | yes |  | BSD-3-Clause | [curve25519-donna](../third-party/texts/curve25519-donna.txt) |
 | [libbacktrace](https://github.com/ianlancetaylor/libbacktrace) | kotlin 2.5.0 |  | yes | BSD-3-Clause | [libbacktrace](../third-party/texts/libbacktrace.txt) |
 | [Protocol Buffers Java Lite](https://github.com/protocolbuffers/protobuf) | 3.19.6, in tink | yes |  | BSD-3-Clause | [protobuf](../third-party/texts/protobuf.txt) |
-| [Public Suffix List](https://publicsuffix.org/list/) | okhttp 5.3.2 | yes |  | MPL-2.0 | [MPL-2.0](../third-party/texts/MPL-2.0.txt) |
-| [SwiftAsyncDNSResolver](https://github.com/apple/swift-async-dns-resolver) | dns-sd-kt 1.1.0 |  | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-swift-async-dns-resolver](../third-party/texts/NOTICE-swift-async-dns-resolver.txt) |
-| [ThreeTen backport](https://github.com/ThreeTen/threetenbp) | kotlin 2.5.0, kotlinx-datetime 0.8.0 | yes | yes | BSD-3-Clause | [threetenbp](../third-party/texts/threetenbp.txt) |
+| [Public Suffix List](https://publicsuffix.org/list/) | okhttp 5.5.1 | yes |  | MPL-2.0 | [MPL-2.0](../third-party/texts/MPL-2.0.txt) |
+| [SwiftAsyncDNSResolver](https://github.com/apple/swift-async-dns-resolver) | dns-sd-kt 1.1.2 |  | yes | Apache-2.0 | [Apache-2.0](../third-party/texts/Apache-2.0.txt), [NOTICE-swift-async-dns-resolver](../third-party/texts/NOTICE-swift-async-dns-resolver.txt) |
+| [ThreeTen backport](https://github.com/ThreeTen/threetenbp) | kotlin 2.5.0, kotlinx-datetime 0.9.1 | yes | yes | BSD-3-Clause | [threetenbp](../third-party/texts/threetenbp.txt) |
 | [Unicode character data](https://www.unicode.org/) | kotlin 2.5.0 |  | yes | LicenseRef-Unicode-UCD | [unicode-kotlin-native](../third-party/texts/unicode-kotlin-native.txt) |
 | [Unicode IDNA mapping table](https://www.unicode.org/reports/tr46/) | 15.1.0, in okhttp | yes |  | Unicode-3.0 | [Unicode-3.0](../third-party/texts/Unicode-3.0.txt) |
 | [UTF8-CPP](https://github.com/nemtrif/utfcpp) | 2.3.4, in kotlin |  | yes | BSL-1.0 | [BSL-1.0](../third-party/texts/BSL-1.0.txt) |
