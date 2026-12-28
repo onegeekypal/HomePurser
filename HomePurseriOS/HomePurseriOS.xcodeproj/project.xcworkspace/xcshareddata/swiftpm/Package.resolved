@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/rickclephas/KMP-NativeCoroutines.git",
       "state" : {
-        "revision" : "54a45fbb15bc0bebc54081f87683830d3bc9e84e",
-        "version" : "1.0.6"
+        "revision" : "fb166e0b8a600c28d8b4e91361d7c52438867b57",
+        "version" : "1.0.8"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/rickclephas/KMP-ObservableViewModel.git",
       "state" : {
-        "revision" : "9c73fbf9c879131715fd71e9e243a4ba10fd53a3",
-        "version" : "1.1.0"
+        "revision" : "31ebc7dc70a8e98f54359ee886c0ecc5dd38594a",
+        "version" : "1.1.1"
       }
     },
     {
